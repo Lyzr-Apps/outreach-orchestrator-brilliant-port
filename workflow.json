@@ -1,0 +1,89 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "CSV Lead Data Input",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "campaign_coordinator",
+      "type": "Agent",
+      "label": "Campaign Coordinator",
+      "nodeCategory": "agent",
+      "agent_id": "6985afd72a763ad393eee3f4",
+      "agent_name": "Campaign Coordinator",
+      "agent_type": "manager"
+    },
+    {
+      "id": "lead_analysis_agent",
+      "type": "Agent",
+      "label": "Lead Analysis Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6985af71705117394b7119de",
+      "agent_name": "Lead Analysis Agent",
+      "agent_type": "sub_agent"
+    },
+    {
+      "id": "email_strategy_agent",
+      "type": "Agent",
+      "label": "Email Strategy Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6985af863b50e9c8d7d7ea38",
+      "agent_name": "Email Strategy Agent",
+      "agent_type": "sub_agent"
+    },
+    {
+      "id": "email_writer_agent",
+      "type": "Agent",
+      "label": "Email Writer Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6985af9f3b50e9c8d7d7ea39",
+      "agent_name": "Email Writer Agent",
+      "agent_type": "sub_agent"
+    },
+    {
+      "id": "email_sender_agent",
+      "type": "Agent",
+      "label": "Email Sender Agent",
+      "nodeCategory": "agent",
+      "agent_id": "6985afbde2c0086a4fc43c66",
+      "agent_name": "Email Sender Agent",
+      "agent_type": "sub_agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Campaign Results",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "campaign_coordinator"
+    },
+    {
+      "source": "campaign_coordinator",
+      "target": "lead_analysis_agent"
+    },
+    {
+      "source": "lead_analysis_agent",
+      "target": "email_strategy_agent"
+    },
+    {
+      "source": "email_strategy_agent",
+      "target": "email_writer_agent"
+    },
+    {
+      "source": "email_writer_agent",
+      "target": "email_sender_agent"
+    },
+    {
+      "source": "email_sender_agent",
+      "target": "output_node"
+    }
+  ],
+  "workflow_pattern": "manager_sub_agent",
+  "description": "Cold Email Automation Platform - Manager orchestrates 4 sub-agents sequentially"
+}

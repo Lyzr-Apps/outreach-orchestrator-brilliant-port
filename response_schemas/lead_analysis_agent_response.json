@@ -1,0 +1,99 @@
+{
+  "agent_name": "Lead Analysis Agent",
+  "agent_id": "6985af71705117394b7119de",
+  "agent_purpose": "lead_analysis",
+  "description": "Parses CSV lead data and infers outreach purpose for each lead",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "leads": [
+        {
+          "lead_id": "string",
+          "name": "string",
+          "email": "string",
+          "company": "string",
+          "role": "string",
+          "context": "string",
+          "inferred_purpose": "string",
+          "analysis_notes": "string"
+        }
+      ],
+      "total_leads": "number",
+      "processing_notes": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "leads": [
+        {
+          "lead_id": "lead_001",
+          "name": "Sarah Chen",
+          "email": "sarah@techcorp.com",
+          "company": "TechCorp Inc",
+          "role": "VP of Engineering",
+          "context": "interested in our DevOps automation platform after attending our webinar",
+          "inferred_purpose": "Follow-up",
+          "analysis_notes": "Sarah expressed interest in our platform after a webinar, suggesting a follow-up to discuss potential solutions tailored to her role as VP of Engineering."
+        },
+        {
+          "lead_id": "lead_002",
+          "name": "Mike Johnson",
+          "email": "mike@retailco.com",
+          "company": "RetailCo",
+          "role": "CTO",
+          "context": "exploring solutions to reduce infrastructure costs and improve deployment speed",
+          "inferred_purpose": "Sales",
+          "analysis_notes": "As a CTO interested in cost reduction and deployment improvements, Mike likely has decision-making authority, aligning with a sales outreach to present our solutions."
+        }
+      ],
+      "total_leads": 2,
+      "processing_notes": "Leads were analyzed based on their roles and contexts provided in the input data."
+    },
+    "metadata": {
+      "agent_name": "Lead Analysis Agent",
+      "timestamp": "2023-11-29T11:55:30Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-06T09:11:40.313819",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "leads": [
+        {
+          "lead_id": "lead_001",
+          "name": "Sarah Chen",
+          "email": "sarah@techcorp.com",
+          "company": "TechCorp Inc",
+          "role": "VP of Engineering",
+          "context": "interested in our DevOps automation platform after attending our webinar",
+          "inferred_purpose": "Follow-up",
+          "analysis_notes": "Sarah expressed interest in our platform after a webinar, suggesting a follow-up to discuss potential solutions tailored to her role as VP of Engineering."
+        },
+        {
+          "lead_id": "lead_002",
+          "name": "Mike Johnson",
+          "email": "mike@retailco.com",
+          "company": "RetailCo",
+          "role": "CTO",
+          "context": "exploring solutions to reduce infrastructure costs and improve deployment speed",
+          "inferred_purpose": "Sales",
+          "analysis_notes": "As a CTO interested in cost reduction and deployment improvements, Mike likely has decision-making authority, aligning with a sales outreach to present our solutions."
+        }
+      ],
+      "total_leads": 2,
+      "processing_notes": "Leads were analyzed based on their roles and contexts provided in the input data."
+    },
+    "metadata": {
+      "agent_name": "Lead Analysis Agent",
+      "timestamp": "2023-11-29T11:55:30Z"
+    }
+  },
+  "test_passed": true
+}

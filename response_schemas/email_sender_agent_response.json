@@ -1,0 +1,95 @@
+{
+  "agent_name": "Email Sender Agent",
+  "agent_id": "6985afbde2c0086a4fc43c66",
+  "agent_purpose": "email_sending",
+  "description": "Executes email sending in simulation mode with delivery status tracking",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "send_results": [
+        {
+          "lead_id": "string",
+          "email": "string",
+          "status": "string",
+          "delivery_status": "string",
+          "timestamp": "string",
+          "notes": "string"
+        }
+      ],
+      "total_sent": "number",
+      "total_pending": "number",
+      "mode": "string",
+      "delivery_notes": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "send_results": [
+        {
+          "lead_id": "Lead 1",
+          "email": "sarah@techcorp.com",
+          "status": "Sent (Simulated)",
+          "delivery_status": "success",
+          "timestamp": "2023-10-05T14:25:35Z",
+          "notes": "Simulation mode: Email marked as sent successfully."
+        },
+        {
+          "lead_id": "Lead 2",
+          "email": "mike@retailco.com",
+          "status": "Sent (Simulated)",
+          "delivery_status": "success",
+          "timestamp": "2023-10-05T14:25:35Z",
+          "notes": "Simulation mode: Email marked as sent successfully."
+        }
+      ],
+      "total_sent": 2,
+      "total_pending": 0,
+      "mode": "simulation",
+      "delivery_notes": "Emails were simulated to be sent successfully."
+    },
+    "metadata": {
+      "agent_name": "Email Sender Agent",
+      "timestamp": "2023-10-05T14:25:35Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-06T09:12:10.456342",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "send_results": [
+        {
+          "lead_id": "Lead 1",
+          "email": "sarah@techcorp.com",
+          "status": "Sent (Simulated)",
+          "delivery_status": "success",
+          "timestamp": "2023-10-05T14:25:35Z",
+          "notes": "Simulation mode: Email marked as sent successfully."
+        },
+        {
+          "lead_id": "Lead 2",
+          "email": "mike@retailco.com",
+          "status": "Sent (Simulated)",
+          "delivery_status": "success",
+          "timestamp": "2023-10-05T14:25:35Z",
+          "notes": "Simulation mode: Email marked as sent successfully."
+        }
+      ],
+      "total_sent": 2,
+      "total_pending": 0,
+      "mode": "simulation",
+      "delivery_notes": "Emails were simulated to be sent successfully."
+    },
+    "metadata": {
+      "agent_name": "Email Sender Agent",
+      "timestamp": "2023-10-05T14:25:35Z"
+    }
+  },
+  "test_passed": true
+}

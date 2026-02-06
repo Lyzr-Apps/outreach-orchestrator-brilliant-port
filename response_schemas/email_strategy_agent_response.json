@@ -1,0 +1,84 @@
+{
+  "agent_name": "Email Strategy Agent",
+  "agent_id": "6985af863b50e9c8d7d7ea38",
+  "agent_purpose": "email_strategy",
+  "description": "Determines optimal email strategy for each lead based on their profile and context",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "strategies": [
+        {
+          "lead_id": "string",
+          "tone": "string",
+          "length": "string",
+          "cta_type": "string",
+          "reasoning": "string"
+        }
+      ],
+      "total_strategies": "number",
+      "strategy_notes": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "strategies": [
+        {
+          "lead_id": "Lead 1",
+          "tone": "formal",
+          "length": "medium",
+          "cta_type": "soft",
+          "reasoning": "Since Sarah Chen is a VP Engineering at a company called TechCorp, a formal tone is appropriate to reflect professionalism and respect for her position. Given the context of a follow-up after a webinar attendance, a medium length email provides enough space to acknowledge her participation, refer to relevant webinar content, and offer further engagement. A soft CTA invites her to explore more about the webinar's subject matter without pressure, as the engagement is still in an informative stage."
+        },
+        {
+          "lead_id": "Lead 2",
+          "tone": "formal",
+          "length": "short",
+          "cta_type": "strong",
+          "reasoning": "Mike Johnson is a CTO at RetailCo, which necessitates a formal tone due to his executive role. The purpose of the outreach is a sales inquiry regarding cost reduction, indicating that a short email is sufficient to quickly get to the point, as busy executives prefer concise communication. A strong CTA should be used to clearly present a value proposition and encourage Mike to take the next step toward a cost-saving solution."
+        }
+      ],
+      "total_strategies": 2,
+      "strategy_notes": "C-level executives require formal and concise communication, especially for initial outreaches and sales inquiries, while follow-ups may expand in length to include more detailed information relevant to their interests."
+    },
+    "metadata": {
+      "agent_name": "Email Strategy Agent",
+      "timestamp": "2023-10-25T13:47:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-06T09:11:52.216905",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "strategies": [
+        {
+          "lead_id": "Lead 1",
+          "tone": "formal",
+          "length": "medium",
+          "cta_type": "soft",
+          "reasoning": "Since Sarah Chen is a VP Engineering at a company called TechCorp, a formal tone is appropriate to reflect professionalism and respect for her position. Given the context of a follow-up after a webinar attendance, a medium length email provides enough space to acknowledge her participation, refer to relevant webinar content, and offer further engagement. A soft CTA invites her to explore more about the webinar's subject matter without pressure, as the engagement is still in an informative stage."
+        },
+        {
+          "lead_id": "Lead 2",
+          "tone": "formal",
+          "length": "short",
+          "cta_type": "strong",
+          "reasoning": "Mike Johnson is a CTO at RetailCo, which necessitates a formal tone due to his executive role. The purpose of the outreach is a sales inquiry regarding cost reduction, indicating that a short email is sufficient to quickly get to the point, as busy executives prefer concise communication. A strong CTA should be used to clearly present a value proposition and encourage Mike to take the next step toward a cost-saving solution."
+        }
+      ],
+      "total_strategies": 2,
+      "strategy_notes": "C-level executives require formal and concise communication, especially for initial outreaches and sales inquiries, while follow-ups may expand in length to include more detailed information relevant to their interests."
+    },
+    "metadata": {
+      "agent_name": "Email Strategy Agent",
+      "timestamp": "2023-10-25T13:47:00Z"
+    }
+  },
+  "test_passed": true
+}

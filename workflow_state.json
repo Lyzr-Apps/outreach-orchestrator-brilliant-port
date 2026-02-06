@@ -1,0 +1,43 @@
+{
+  "agents": [
+    {
+      "name": "Campaign Coordinator",
+      "agent_id": "6985afd72a763ad393eee3f4",
+      "type": "manager",
+      "description": "Orchestrates cold email campaign workflow by coordinating Lead Analysis, Email Strategy, Email Writer, and Email Sender agents sequentially",
+      "managed_agents": [
+        "6985af71705117394b7119de",
+        "6985af863b50e9c8d7d7ea38",
+        "6985af9f3b50e9c8d7d7ea39",
+        "6985afbde2c0086a4fc43c66"
+      ]
+    },
+    {
+      "name": "Lead Analysis Agent",
+      "agent_id": "6985af71705117394b7119de",
+      "type": "sub_agent",
+      "description": "Parses CSV lead data and infers outreach purpose for each lead"
+    },
+    {
+      "name": "Email Strategy Agent",
+      "agent_id": "6985af863b50e9c8d7d7ea38",
+      "type": "sub_agent",
+      "description": "Determines optimal email strategy for each lead based on their profile and context"
+    },
+    {
+      "name": "Email Writer Agent",
+      "agent_id": "6985af9f3b50e9c8d7d7ea39",
+      "type": "sub_agent",
+      "description": "Generates personalized cold email subject lines and body content"
+    },
+    {
+      "name": "Email Sender Agent",
+      "agent_id": "6985afbde2c0086a4fc43c66",
+      "type": "sub_agent",
+      "description": "Executes email sending in simulation mode with delivery status tracking"
+    }
+  ],
+  "workflow_pattern": "manager_sub_agent",
+  "total_agents": 5,
+  "created_at": "2026-02-06T00:00:00Z"
+}

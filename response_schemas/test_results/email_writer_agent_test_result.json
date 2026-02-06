@@ -1,0 +1,35 @@
+{
+  "agent_name": "Email Writer Agent",
+  "agent_id": "6985af9f3b50e9c8d7d7ea39",
+  "test_message": "Write emails for: Lead 1 - Sarah Chen, TechCorp, VP Engineering, Strategy: casual tone, short length, soft CTA (webinar follow-up). Lead 2 - Mike Johnson, RetailCo, CTO, Strategy: formal tone, medium length, strong CTA (cost reduction demo).",
+  "expected_purpose": "copywriter",
+  "timestamp": "2026-02-06T09:12:03.202640",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "emails": [
+        {
+          "lead_id": "Lead 1",
+          "subject_line": "Thanks for joining our webinar, Sarah!",
+          "email_body": "Hi Sarah,\n\nThanks for attending our Tech Innovations webinar! I hope you found it insightful. If you have any thoughts or questions, I'd love to chat and hear your feedback.\n\nBest,\n[Your Name]",
+          "personalization_notes": "Used Sarah's name in greeting and mentioned the webinar as context to make it personal."
+        },
+        {
+          "lead_id": "Lead 2",
+          "subject_line": "Discover Cost Savings for RetailCo",
+          "email_body": "Dear Mike,\n\nI hope this message finds you well. At [Your Company], we specialize in improving efficiency and reducing costs, which could be particularly beneficial for RetailCo. I would like to schedule a demonstration at your convenience to show how our solutions can meet your needs.\n\nLooking forward to your positive response.\n\nSincerely,\n[Your Name]",
+          "personalization_notes": "Addressed Mike by name, referenced RetailCo's potential needs for cost reduction to make the email relevant and compelling."
+        }
+      ],
+      "total_emails": 2,
+      "writing_notes": "Each email is tailored to the lead's role and company, following the tone and length specified in the strategy. Subject lines are under 60 characters and engaging."
+    },
+    "metadata": {
+      "agent_name": "Email Writer Agent",
+      "timestamp": "2023-11-27T19:20:30Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"emails\": [\n      {\n        \"lead_id\": \"Lead 1\",\n        \"subject_line\": \"Thanks for joining our webinar, Sarah!\",\n        \"email_body\": \"Hi Sarah,\\n\\nThanks for attending our Tech Innovations webinar! I hope you found it insightful. If you have any thoughts or questions, I'd love to chat and hear your feedback.\\n\\nBest,\\n[Your Name]\",\n        \"personalization_notes\": \"Used Sarah's name in greeting and mentioned the webinar as context to make it personal.\"\n      },\n      {\n        \"lead_id\": \"Lead 2\",\n        \"subject_line\": \"Discover Cost Savings for RetailCo\",\n        \"email_body\": \"Dear Mike,\\n\\nI hope this message finds you well. At [Your Company], we specialize in improving efficiency and reducing costs, which could be particularly beneficial for RetailCo. I would like to schedule a demonstration at your convenience to show how our solutions can meet your needs.\\n\\nLooking forward to your positive response.\\n\\nSincerely,\\n[Your Name]\",\n        \"personalization_notes\": \"Addressed Mike by name, referenced RetailCo's potential needs for cost reduction to make the email relevant and compelling.\"\n      }\n    ],\n    \"total_emails\": 2,\n    \"writing_notes\": \"Each email is tailored to the lead's role and company, following the tone and length specified in the strategy. Subject lines are under 60 characters and engaging.\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Email Writer Agent\",\n    \"timestamp\": \"2023-11-27T19:20:30Z\"\n  }\n}"
+}

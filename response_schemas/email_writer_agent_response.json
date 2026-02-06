@@ -1,0 +1,79 @@
+{
+  "agent_name": "Email Writer Agent",
+  "agent_id": "6985af9f3b50e9c8d7d7ea39",
+  "agent_purpose": "email_writing",
+  "description": "Generates personalized cold email subject lines and body content",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "emails": [
+        {
+          "lead_id": "string",
+          "subject_line": "string",
+          "email_body": "string",
+          "personalization_notes": "string"
+        }
+      ],
+      "total_emails": "number",
+      "writing_notes": "string"
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "emails": [
+        {
+          "lead_id": "Lead 1",
+          "subject_line": "Thanks for joining our webinar, Sarah!",
+          "email_body": "Hi Sarah,\n\nThanks for attending our Tech Innovations webinar! I hope you found it insightful. If you have any thoughts or questions, I'd love to chat and hear your feedback.\n\nBest,\n[Your Name]",
+          "personalization_notes": "Used Sarah's name in greeting and mentioned the webinar as context to make it personal."
+        },
+        {
+          "lead_id": "Lead 2",
+          "subject_line": "Discover Cost Savings for RetailCo",
+          "email_body": "Dear Mike,\n\nI hope this message finds you well. At [Your Company], we specialize in improving efficiency and reducing costs, which could be particularly beneficial for RetailCo. I would like to schedule a demonstration at your convenience to show how our solutions can meet your needs.\n\nLooking forward to your positive response.\n\nSincerely,\n[Your Name]",
+          "personalization_notes": "Addressed Mike by name, referenced RetailCo's potential needs for cost reduction to make the email relevant and compelling."
+        }
+      ],
+      "total_emails": 2,
+      "writing_notes": "Each email is tailored to the lead's role and company, following the tone and length specified in the strategy. Subject lines are under 60 characters and engaging."
+    },
+    "metadata": {
+      "agent_name": "Email Writer Agent",
+      "timestamp": "2023-11-27T19:20:30Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-06T09:12:03.203072",
+  "test_message_used": "Hello, provide a sample response",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "emails": [
+        {
+          "lead_id": "Lead 1",
+          "subject_line": "Thanks for joining our webinar, Sarah!",
+          "email_body": "Hi Sarah,\n\nThanks for attending our Tech Innovations webinar! I hope you found it insightful. If you have any thoughts or questions, I'd love to chat and hear your feedback.\n\nBest,\n[Your Name]",
+          "personalization_notes": "Used Sarah's name in greeting and mentioned the webinar as context to make it personal."
+        },
+        {
+          "lead_id": "Lead 2",
+          "subject_line": "Discover Cost Savings for RetailCo",
+          "email_body": "Dear Mike,\n\nI hope this message finds you well. At [Your Company], we specialize in improving efficiency and reducing costs, which could be particularly beneficial for RetailCo. I would like to schedule a demonstration at your convenience to show how our solutions can meet your needs.\n\nLooking forward to your positive response.\n\nSincerely,\n[Your Name]",
+          "personalization_notes": "Addressed Mike by name, referenced RetailCo's potential needs for cost reduction to make the email relevant and compelling."
+        }
+      ],
+      "total_emails": 2,
+      "writing_notes": "Each email is tailored to the lead's role and company, following the tone and length specified in the strategy. Subject lines are under 60 characters and engaging."
+    },
+    "metadata": {
+      "agent_name": "Email Writer Agent",
+      "timestamp": "2023-11-27T19:20:30Z"
+    }
+  },
+  "test_passed": true
+}

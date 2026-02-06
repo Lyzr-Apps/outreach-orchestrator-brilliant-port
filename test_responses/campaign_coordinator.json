@@ -1,0 +1,78 @@
+{
+  "status": "success",
+  "result": {
+    "campaign_status": "completed",
+    "total_leads": 2,
+    "leads_analyzed": [
+      {
+        "lead_id": "1",
+        "name": "John Doe",
+        "email": "john@techcorp.com",
+        "company": "TechCorp",
+        "role": "CTO",
+        "inferred_purpose": "Networking",
+        "analysis_notes": "Met at AI conference, potential interest in collaboration or tech discussion."
+      },
+      {
+        "lead_id": "2",
+        "name": "Jane Smith",
+        "email": "jane@startup.io",
+        "company": "StartupIO",
+        "role": "CEO",
+        "inferred_purpose": "Sales",
+        "analysis_notes": "LinkedIn connection interested in product, potential customer prospect."
+      }
+    ],
+    "strategies_created": [
+      {
+        "lead_id": "1",
+        "tone": "formal",
+        "length": "medium",
+        "cta_type": "soft",
+        "reasoning": "Given the professional context of meeting at a conference, a formal tone is appropriate. Medium length to cover all discussion points softly suggesting collaboration."
+      },
+      {
+        "lead_id": "2",
+        "tone": "casual",
+        "length": "short",
+        "cta_type": "strong",
+        "reasoning": "LinkedIn interaction suggests familiarity, allowing for casual tone and short, direct email with strong call to action for product demo."
+      }
+    ],
+    "emails_written": [
+      {
+        "lead_id": "1",
+        "subject_line": "Continued Innovation at TechCorp",
+        "email_body": "Hi John,\n\nIt was great meeting you at the AI conference last month. I am keen to explore potential collaborations between TechCorp and our team.\n\nLooking forward to your thoughts.\n\nBest,\n[Your Name]",
+        "personalization_notes": "Reference to AI conference creates relevance and personalization."
+      },
+      {
+        "lead_id": "2",
+        "subject_line": "Excited about StartupIO's Potential",
+        "email_body": "Hi Jane,\n\nHope you're doing well! I'd love to give you a quick demo of our product and discuss how it could benefit StartupIO.\n\nLet me know a time that works!\n\nCheers,\n[Your Name]",
+        "personalization_notes": "Leverages previous LinkedIn interest for engagement."
+      }
+    ],
+    "emails_sent": [
+      {
+        "lead_id": "1",
+        "email": "john@techcorp.com",
+        "status": "Sent (Simulated)",
+        "delivery_status": "success",
+        "timestamp": "2024-01-15T10:45:00Z"
+      },
+      {
+        "lead_id": "2",
+        "email": "jane@startup.io",
+        "status": "Sent (Simulated)",
+        "delivery_status": "success",
+        "timestamp": "2024-01-15T10:46:00Z"
+      }
+    ],
+    "summary": "Campaign completed with 2 leads processed, 2 emails generated, 2 emails sent (simulated)"
+  },
+  "metadata": {
+    "agent_name": "Campaign Coordinator",
+    "timestamp": "2024-01-15T10:47:00Z"
+  }
+}

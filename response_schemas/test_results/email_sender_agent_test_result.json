@@ -1,0 +1,41 @@
+{
+  "agent_name": "Email Sender Agent",
+  "agent_id": "6985afbde2c0086a4fc43c66",
+  "test_message": "Simulate sending for approved emails: Lead 1 - sarah@techcorp.com (approved), Lead 2 - mike@retailco.com (approved).",
+  "expected_purpose": "sender",
+  "timestamp": "2026-02-06T09:12:10.455901",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "send_results": [
+        {
+          "lead_id": "Lead 1",
+          "email": "sarah@techcorp.com",
+          "status": "Sent (Simulated)",
+          "delivery_status": "success",
+          "timestamp": "2023-10-05T14:25:35Z",
+          "notes": "Simulation mode: Email marked as sent successfully."
+        },
+        {
+          "lead_id": "Lead 2",
+          "email": "mike@retailco.com",
+          "status": "Sent (Simulated)",
+          "delivery_status": "success",
+          "timestamp": "2023-10-05T14:25:35Z",
+          "notes": "Simulation mode: Email marked as sent successfully."
+        }
+      ],
+      "total_sent": 2,
+      "total_pending": 0,
+      "mode": "simulation",
+      "delivery_notes": "Emails were simulated to be sent successfully."
+    },
+    "metadata": {
+      "agent_name": "Email Sender Agent",
+      "timestamp": "2023-10-05T14:25:35Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"send_results\": [\n      {\n        \"lead_id\": \"Lead 1\",\n        \"email\": \"sarah@techcorp.com\",\n        \"status\": \"Sent (Simulated)\",\n        \"delivery_status\": \"success\",\n        \"timestamp\": \"2023-10-05T14:25:35Z\",\n        \"notes\": \"Simulation mode: Email marked as sent successfully.\"\n      },\n      {\n        \"lead_id\": \"Lead 2\",\n        \"email\": \"mike@retailco.com\",\n        \"status\": \"Sent (Simulated)\",\n        \"delivery_status\": \"success\",\n        \"timestamp\": \"2023-10-05T14:25:35Z\",\n        \"notes\": \"Simulation mode: Email marked as sent successfully.\"\n      }\n    ],\n    \"total_sent\": 2,\n    \"total_pending\": 0,\n    \"mode\": \"simulation\",\n    \"delivery_notes\": \"Emails were simulated to be sent successfully.\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Email Sender Agent\",\n    \"timestamp\": \"2023-10-05T14:25:35Z\"\n  }\n}"
+}
